@@ -1,1 +1,3 @@
+Hello Git
 Change made in MAIN branch
+Code from the FEATURE branch
